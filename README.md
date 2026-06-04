@@ -16,8 +16,8 @@
 
 <br>
 
-[![GitHub stars](https://img.shields.io/github/stars/abailey81/MatchOracle?style=social)](https://github.com/abailey81/MatchOracle/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/abailey81/MatchOracle?style=social)](https://github.com/abailey81/MatchOracle/network/members)
+[![GitHub stars](https://img.shields.io/github/stars/fb4vprmxyd-web/Match-Oracle?style=social)](https://github.com/fb4vprmxyd-web/Match-Oracle/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/fb4vprmxyd-web/Match-Oracle?style=social)](https://github.com/fb4vprmxyd-web/Match-Oracle/network/members)
 
 ---
 
@@ -175,7 +175,7 @@ Layer 3: Best Ensemble Selection
 ## Getting Started
 
 ```bash
-git clone https://github.com/abailey81/MatchOracle.git
+git clone https://github.com/fb4vprmxyd-web/Match-Oracle.git
 cd MatchOracle
 
 # Setup
