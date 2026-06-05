@@ -12,7 +12,6 @@
 [![scikit-learn](https://img.shields.io/badge/sklearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)](https://xgboost.readthedocs.io/)
 [![LightGBM](https://img.shields.io/badge/LightGBM-2980B9?style=for-the-badge)](https://lightgbm.readthedocs.io/)
-[![License](https://img.shields.io/badge/MIT-green?style=for-the-badge)](LICENSE)
 
 <br>
 
@@ -217,8 +216,6 @@ MatchOracle/
 ---
 
 <div align="center">
-
-**[MIT License](LICENSE)**
 
 Built with scikit-learn, XGBoost, LightGBM, CatBoost, and RoBERTa
 
